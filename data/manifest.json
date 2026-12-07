@@ -5,46 +5,46 @@
       "aspect": "author",
       "iri": "https://orcid.org/0000-0002-9593-2294",
       "file": "data/author/wikidata_Q18618629.nq.gz",
-      "quads": 5262,
-      "bytes": 53108,
-      "generated": "2026-11-30T04:26:13.722Z",
+      "quads": 5289,
+      "bytes": 53373,
+      "generated": "2026-12-07T04:25:44.317Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "author neighbourhood",
           "quads": 1608,
-          "ms": 1456
-        },
-        {
-          "source": "crossref",
-          "what": "works with this ORCID",
-          "quads": 60,
-          "ms": 217
+          "ms": 716
         },
         {
           "source": "orcid",
           "what": "record and works",
           "quads": 10,
-          "ms": 293
+          "ms": 332
+        },
+        {
+          "source": "crossref",
+          "what": "works with this ORCID",
+          "quads": 60,
+          "ms": 352
+        },
+        {
+          "source": "openalex",
+          "what": "works by this author",
+          "quads": 5521,
+          "ms": 778
         },
         {
           "source": "datacite",
           "what": "works with this ORCID",
           "quads": 0,
-          "ms": 621
-        },
-        {
-          "source": "openalex",
-          "what": "works by this author",
-          "quads": 5483,
-          "ms": 1048
+          "ms": 781
         },
         {
           "source": "pubmed",
-          "what": "80 DOIs looked up in PubMed (RDF Portal)",
+          "what": "81 DOIs looked up in PubMed (RDF Portal)",
           "quads": 30,
-          "ms": 1818
+          "ms": 2037
         }
       ]
     },
@@ -53,58 +53,58 @@
       "aspect": "author",
       "iri": "https://orcid.org/0000-0001-9488-1870",
       "file": "data/author/orcid_0000-0001-9488-1870.nq.gz",
-      "quads": 33148,
-      "bytes": 314225,
-      "generated": "2026-11-30T04:26:25.098Z",
+      "quads": 33166,
+      "bytes": 314602,
+      "generated": "2026-12-07T04:25:52.142Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "author neighbourhood",
           "quads": 6971,
-          "ms": 1435
+          "ms": 969
         },
         {
           "source": "crossref",
           "what": "works with this ORCID",
           "quads": 5911,
-          "ms": 333
+          "ms": 137
+        },
+        {
+          "source": "orcid",
+          "what": "record and works",
+          "quads": 1307,
+          "ms": 347
         },
         {
           "source": "datacite",
           "what": "works with this ORCID",
           "quads": 6925,
-          "ms": 778
-        },
-        {
-          "source": "orcid",
-          "what": "record and works",
-          "quads": 1303,
-          "ms": 970
+          "ms": 681
         },
         {
           "source": "openalex",
           "what": "works by this author",
-          "quads": 15858,
-          "ms": 1645
+          "quads": 15886,
+          "ms": 780
         },
         {
           "source": "crossref",
-          "what": "142 more DOIs from ORCID",
+          "what": "143 more DOIs from ORCID",
           "quads": 270,
-          "ms": 86
+          "ms": 72
         },
         {
           "source": "datacite",
-          "what": "136 more DOIs from ORCID",
+          "what": "137 more DOIs from ORCID",
           "quads": 3632,
-          "ms": 1337
+          "ms": 1212
         },
         {
           "source": "pubmed",
-          "what": "579 DOIs looked up in PubMed (RDF Portal)",
+          "what": "581 DOIs looked up in PubMed (RDF Portal)",
           "quads": 452,
-          "ms": 5527
+          "ms": 2423
         }
       ]
     },
@@ -113,40 +113,40 @@
       "aspect": "work",
       "iri": "https://doi.org/10.1145/2629489",
       "file": "data/work/doi_10.1145_2629489.nq.gz",
-      "quads": 6489,
-      "bytes": 101827,
-      "generated": "2026-11-30T04:26:28.300Z",
+      "quads": 6493,
+      "bytes": 101899,
+      "generated": "2026-12-07T04:25:54.316Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "work neighbourhood",
-          "quads": 5582,
-          "ms": 1678
+          "quads": 5587,
+          "ms": 744
         },
         {
           "source": "crossref",
           "what": "work and references",
           "quads": 36,
-          "ms": 236
-        },
-        {
-          "source": "pubmed",
-          "what": "PubMed record, authors and MeSH (RDF Portal)",
-          "quads": 0,
-          "ms": 504
+          "ms": 205
         },
         {
           "source": "datacite",
           "what": "work and relations",
           "quads": 0,
-          "ms": 507
+          "ms": 285
         },
         {
           "source": "openalex",
           "what": "work, references, citing works",
-          "quads": 877,
-          "ms": 842
+          "quads": 876,
+          "ms": 411
+        },
+        {
+          "source": "pubmed",
+          "what": "PubMed record, authors and MeSH (RDF Portal)",
+          "quads": 0,
+          "ms": 877
         }
       ]
     },
@@ -155,16 +155,16 @@
       "aspect": "topic",
       "iri": "http://www.wikidata.org/entity/Q2013",
       "file": "data/topic/wikidata_Q2013.nq.gz",
-      "quads": 15769,
-      "bytes": 212951,
-      "generated": "2026-11-30T04:26:32.332Z",
+      "quads": 15817,
+      "bytes": 213654,
+      "generated": "2026-12-07T04:25:55.974Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "topic neighbourhood",
-          "quads": 20814,
-          "ms": 3708
+          "quads": 20882,
+          "ms": 1396
         }
       ]
     },
@@ -173,28 +173,28 @@
       "aspect": "venue",
       "iri": "http://www.wikidata.org/entity/Q27725928",
       "file": "data/venue/issn_2052-4463.nq.gz",
-      "quads": 125844,
-      "bytes": 1288592,
-      "generated": "2026-11-30T04:26:39.775Z",
+      "quads": 124434,
+      "bytes": 1279450,
+      "generated": "2026-12-07T04:26:00.933Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "venue neighbourhood",
-          "quads": 67787,
-          "ms": 2758
+          "quads": 67799,
+          "ms": 1361
         },
         {
           "source": "crossref",
           "what": "journal and recent works",
-          "quads": 30561,
-          "ms": 639
+          "quads": 28923,
+          "ms": 586
         },
         {
           "source": "openalex",
           "what": "source and recent works",
-          "quads": 44783,
-          "ms": 3698
+          "quads": 45070,
+          "ms": 2146
         }
       ]
     },
@@ -203,16 +203,16 @@
       "aspect": "term",
       "iri": "http://purl.obolibrary.org/obo/MONDO_0005148",
       "file": "data/term/obo_MONDO_0005148.nq.gz",
-      "quads": 15904,
-      "bytes": 222875,
-      "generated": "2026-11-30T04:26:48.806Z",
+      "quads": 15948,
+      "bytes": 223618,
+      "generated": "2026-12-07T04:26:07.740Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "obo",
           "what": "term, hierarchy and cross-references (OLS)",
           "quads": 135,
-          "ms": 1712
+          "ms": 1553
         },
         {
           "source": "reconcile",
@@ -223,32 +223,32 @@
         {
           "source": "wikidata",
           "what": "term neighbourhood",
-          "quads": 21022,
-          "ms": 2930
+          "quads": 21067,
+          "ms": 1415
         },
         {
           "source": "wikidata",
           "what": "gene associations (live)",
           "quads": 627,
-          "ms": 925
+          "ms": 538
         },
         {
           "source": "rdfportal",
           "what": "TogoID links and ClinVar variants",
           "quads": 16,
-          "ms": 863
+          "ms": 1347
         },
         {
           "source": "rdfportal",
           "what": "NANDO codes checked",
           "quads": 3,
-          "ms": 121
+          "ms": 173
         },
         {
           "source": "ols",
           "what": "codes checked in OLS",
           "quads": 24,
-          "ms": 1113
+          "ms": 819
         }
       ]
     },
@@ -257,40 +257,40 @@
       "aspect": "term",
       "iri": "http://www.orpha.net/ORDO/Orphanet_558",
       "file": "data/term/obo_Orphanet_558.nq.gz",
-      "quads": 13794,
-      "bytes": 201696,
-      "generated": "2026-11-30T04:26:54.400Z",
+      "quads": 13792,
+      "bytes": 201621,
+      "generated": "2026-12-07T04:26:14.566Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "obo",
           "what": "term, hierarchy and cross-references (OLS)",
           "quads": 83,
-          "ms": 423
+          "ms": 302
         },
         {
           "source": "wikidata",
           "what": "term neighbourhood",
           "quads": 19461,
-          "ms": 2481
+          "ms": 3377
         },
         {
           "source": "wikidata",
           "what": "gene associations (live)",
           "quads": 8,
-          "ms": 563
+          "ms": 294
         },
         {
           "source": "rdfportal",
           "what": "TogoID links and ClinVar variants",
           "quads": 19,
-          "ms": 889
+          "ms": 1496
         },
         {
           "source": "ols",
           "what": "codes checked in OLS",
           "quads": 18,
-          "ms": 987
+          "ms": 1109
         }
       ]
     }
@@ -311,5 +311,5 @@
     "wikidata:Q208562": "obo:Orphanet_558",
     "openalex:A5111465891": "wikidata:Q18618629"
   },
-  "generated": "2026-11-30T04:26:54.416Z"
+  "generated": "2026-12-07T04:26:14.569Z"
 }
