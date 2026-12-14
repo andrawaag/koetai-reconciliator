@@ -5,46 +5,46 @@
       "aspect": "author",
       "iri": "https://orcid.org/0000-0002-9593-2294",
       "file": "data/author/wikidata_Q18618629.nq.gz",
-      "quads": 5289,
-      "bytes": 53373,
-      "generated": "2026-12-07T04:25:44.317Z",
+      "quads": 5255,
+      "bytes": 53183,
+      "generated": "2026-12-14T04:30:13.146Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "author neighbourhood",
           "quads": 1608,
-          "ms": 716
+          "ms": 1708
         },
         {
           "source": "orcid",
           "what": "record and works",
           "quads": 10,
-          "ms": 332
-        },
-        {
-          "source": "crossref",
-          "what": "works with this ORCID",
-          "quads": 60,
-          "ms": 352
-        },
-        {
-          "source": "openalex",
-          "what": "works by this author",
-          "quads": 5521,
-          "ms": 778
+          "ms": 372
         },
         {
           "source": "datacite",
           "what": "works with this ORCID",
           "quads": 0,
-          "ms": 781
+          "ms": 804
+        },
+        {
+          "source": "openalex",
+          "what": "works by this author",
+          "quads": 5470,
+          "ms": 1721
+        },
+        {
+          "source": "crossref",
+          "what": "works with this ORCID",
+          "quads": 60,
+          "ms": 7742
         },
         {
           "source": "pubmed",
-          "what": "81 DOIs looked up in PubMed (RDF Portal)",
+          "what": "80 DOIs looked up in PubMed (RDF Portal)",
           "quads": 30,
-          "ms": 2037
+          "ms": 871
         }
       ]
     },
@@ -53,100 +53,106 @@
       "aspect": "author",
       "iri": "https://orcid.org/0000-0001-9488-1870",
       "file": "data/author/orcid_0000-0001-9488-1870.nq.gz",
-      "quads": 33166,
-      "bytes": 314602,
-      "generated": "2026-12-07T04:25:52.142Z",
+      "quads": 27029,
+      "bytes": 240889,
+      "generated": "2026-12-14T04:31:44.354Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "author neighbourhood",
-          "quads": 6971,
-          "ms": 969
-        },
-        {
-          "source": "crossref",
-          "what": "works with this ORCID",
-          "quads": 5911,
-          "ms": 137
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 42s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { ?work wdt:P50 ?a . ?a rdfs:label ?l ; wdt:P496 ?orcid . }\\nWHERE {\\n  ?work wdt:P50 wd:Q20895785 ; wdt:P50 ?a .\\n  OPTIONAL { ?a rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") }\\n  OPTIONAL { ?a wdt:P496 ?orcid }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 1,\n        \"total\": 1\n    }\n}",
+          "ms": 25718
         },
         {
           "source": "orcid",
           "what": "record and works",
-          "quads": 1307,
-          "ms": 347
+          "quads": 1311,
+          "ms": 549
         },
         {
           "source": "datacite",
           "what": "works with this ORCID",
           "quads": 6925,
-          "ms": 681
+          "ms": 1221
         },
         {
           "source": "openalex",
           "what": "works by this author",
-          "quads": 15886,
-          "ms": 780
+          "quads": 15034,
+          "ms": 1744
         },
         {
           "source": "crossref",
-          "what": "143 more DOIs from ORCID",
+          "what": "works with this ORCID",
+          "quads": 5911,
+          "ms": 4526
+        },
+        {
+          "source": "crossref",
+          "what": "144 more DOIs from ORCID",
           "quads": 270,
-          "ms": 72
+          "ms": 3093
         },
         {
           "source": "datacite",
-          "what": "137 more DOIs from ORCID",
-          "quads": 3632,
-          "ms": 1212
+          "what": "138 more DOIs from ORCID",
+          "quads": 3671,
+          "ms": 54311
         },
         {
           "source": "pubmed",
-          "what": "581 DOIs looked up in PubMed (RDF Portal)",
+          "what": "576 DOIs looked up in PubMed (RDF Portal)",
           "quads": 452,
-          "ms": 2423
+          "ms": 1406
         }
       ]
     },
     "doi:10.1145/2629489": {
-      "name": "Wikidata: A Free Collaborative Knowledgebase",
+      "name": "Wikidata: a free collaborative knowledgebase",
       "aspect": "work",
       "iri": "https://doi.org/10.1145/2629489",
       "file": "data/work/doi_10.1145_2629489.nq.gz",
-      "quads": 6493,
-      "bytes": 101899,
-      "generated": "2026-12-07T04:25:54.316Z",
+      "quads": 914,
+      "bytes": 17683,
+      "generated": "2026-12-14T04:32:45.061Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
-          "what": "work neighbourhood",
-          "quads": 5587,
-          "ms": 744
-        },
-        {
-          "source": "crossref",
-          "what": "work and references",
-          "quads": 36,
-          "ms": 205
-        },
-        {
-          "source": "datacite",
-          "what": "work and relations",
+          "what": "Q18507561 found by live search (P356 10.1145/2629489); not yet in the SPARQL copy",
           "quads": 0,
-          "ms": 285
+          "ms": 0
         },
         {
-          "source": "openalex",
-          "what": "work, references, citing works",
-          "quads": 876,
-          "ms": 411
+          "source": "wikidata",
+          "what": "work neighbourhood",
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 186s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q18507561 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q18507561 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q18507561 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q18507561 wdt:P31 ?t } UNION { wd:Q18507561 wdt:P496 ?orcid } UNION { wd:Q18507561 wdt:P356 ?doi }\\n  UNION { wd:Q18507561 wdt:P236 ?issn } UNION { wd:Q18507561 wdt:P856 ?web } UNION { wd:Q18507561 wdt:P10283 ?openalex } UNION { wd:Q18507561 wdt:P577 ?date } UNION { wd:Q18507561 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 2,\n        \"total\": 2\n    }\n}",
+          "ms": 31268
         },
         {
           "source": "pubmed",
           "what": "PubMed record, authors and MeSH (RDF Portal)",
           "quads": 0,
-          "ms": 877
+          "ms": 524
+        },
+        {
+          "source": "datacite",
+          "what": "work and relations",
+          "quads": 0,
+          "ms": 626
+        },
+        {
+          "source": "openalex",
+          "what": "work, references, citing works",
+          "quads": 876,
+          "ms": 918
+        },
+        {
+          "source": "crossref",
+          "what": "work and references",
+          "quads": 36,
+          "ms": 2653
         }
       ]
     },
@@ -171,30 +177,30 @@
     "issn:2052-4463": {
       "name": "Scientific Data",
       "aspect": "venue",
-      "iri": "http://www.wikidata.org/entity/Q27725928",
+      "iri": "urn:issn:2052-4463",
       "file": "data/venue/issn_2052-4463.nq.gz",
-      "quads": 124434,
-      "bytes": 1279450,
-      "generated": "2026-12-07T04:26:00.933Z",
+      "quads": 66635,
+      "bytes": 613738,
+      "generated": "2026-12-14T04:36:44.409Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "wikidata",
           "what": "venue neighbourhood",
-          "quads": 67799,
-          "ms": 1361
-        },
-        {
-          "source": "crossref",
-          "what": "journal and recent works",
-          "quads": 28923,
-          "ms": 586
+          "error": "Invalid SPARQL endpoint response from https://qlever.dev/api/wikidata (HTTP status 429):\n{\n    \"exception\": \"The query was rejected because the queries from auto-b262b365 have used up their budget of 600s of query time per 3600s (see the runtime parameters `client-query-time-long-budget` and `client-query-time-long-window`). Please retry in 46s\",\n    \"query\": \"PREFIX wd: <http://www.wikidata.org/entity/>\\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\\nPREFIX schema: <http://schema.org/>\\n\\nCONSTRUCT { wd:Q27725928 rdfs:label ?l ; schema:description ?d ; wdt:P31 ?t ; wdt:P496 ?orcid ; wdt:P356 ?doi ; wdt:P236 ?issn ; wdt:P856 ?web ; wdt:P10283 ?openalex ; wdt:P577 ?date ; wdt:P1476 ?title . }\\nWHERE {\\n  { wd:Q27725928 rdfs:label ?l FILTER(LANG(?l) = \\\"en\\\") } UNION { wd:Q27725928 schema:description ?d FILTER(LANG(?d) = \\\"en\\\") }\\n  UNION { wd:Q27725928 wdt:P31 ?t } UNION { wd:Q27725928 wdt:P496 ?orcid } UNION { wd:Q27725928 wdt:P356 ?doi }\\n  UNION { wd:Q27725928 wdt:P236 ?issn } UNION { wd:Q27725928 wdt:P856 ?web } UNION { wd:Q27725928 wdt:P10283 ?openalex } UNION { wd:Q27725928 wdt:P577 ?date } UNION { wd:Q27725928 wdt:P1476 ?title }\\n}\\n\",\n    \"resultsize\": 0,\n    \"status\": \"ERROR\",\n    \"time\": {\n        \"computeResult\": 1,\n        \"total\": 1\n    }\n}",
+          "ms": 32254
         },
         {
           "source": "openalex",
           "what": "source and recent works",
-          "quads": 45070,
-          "ms": 2146
+          "quads": 44094,
+          "ms": 3748
+        },
+        {
+          "source": "crossref",
+          "what": "journal and recent works",
+          "quads": 26310,
+          "ms": 9167
         }
       ]
     },
@@ -203,16 +209,16 @@
       "aspect": "term",
       "iri": "http://purl.obolibrary.org/obo/MONDO_0005148",
       "file": "data/term/obo_MONDO_0005148.nq.gz",
-      "quads": 15948,
-      "bytes": 223618,
-      "generated": "2026-12-07T04:26:07.740Z",
+      "quads": 15946,
+      "bytes": 223604,
+      "generated": "2026-12-14T04:38:45.216Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
         {
           "source": "obo",
           "what": "term, hierarchy and cross-references (OLS)",
           "quads": 135,
-          "ms": 1553
+          "ms": 2510
         },
         {
           "source": "reconcile",
@@ -223,32 +229,32 @@
         {
           "source": "wikidata",
           "what": "term neighbourhood",
-          "quads": 21067,
-          "ms": 1415
+          "quads": 21065,
+          "ms": 17930
         },
         {
           "source": "wikidata",
           "what": "gene associations (live)",
           "quads": 627,
-          "ms": 538
+          "ms": 3199
         },
         {
           "source": "rdfportal",
           "what": "TogoID links and ClinVar variants",
           "quads": 16,
-          "ms": 1347
+          "ms": 1352
         },
         {
           "source": "rdfportal",
           "what": "NANDO codes checked",
           "quads": 3,
-          "ms": 173
+          "ms": 111
         },
         {
           "source": "ols",
           "what": "codes checked in OLS",
           "quads": 24,
-          "ms": 819
+          "ms": 1529
         }
       ]
     },
@@ -258,39 +264,45 @@
       "iri": "http://www.orpha.net/ORDO/Orphanet_558",
       "file": "data/term/obo_Orphanet_558.nq.gz",
       "quads": 13792,
-      "bytes": 201621,
-      "generated": "2026-12-07T04:26:14.566Z",
+      "bytes": 201624,
+      "generated": "2026-12-14T04:39:35.991Z",
       "endpoint": "https://qlever.dev/api/wikidata",
       "log": [
+        {
+          "source": "wikidata",
+          "what": "Q208562 found by live search (P1550 558); not yet in the SPARQL copy",
+          "quads": 0,
+          "ms": 0
+        },
         {
           "source": "obo",
           "what": "term, hierarchy and cross-references (OLS)",
           "quads": 83,
-          "ms": 302
+          "ms": 2291
         },
         {
           "source": "wikidata",
           "what": "term neighbourhood",
           "quads": 19461,
-          "ms": 3377
+          "ms": 17726
         },
         {
           "source": "wikidata",
           "what": "gene associations (live)",
           "quads": 8,
-          "ms": 294
+          "ms": 2279
         },
         {
           "source": "rdfportal",
           "what": "TogoID links and ClinVar variants",
           "quads": 19,
-          "ms": 1496
+          "ms": 822
         },
         {
           "source": "ols",
           "what": "codes checked in OLS",
           "quads": 18,
-          "ms": 1109
+          "ms": 1126
         }
       ]
     }
@@ -311,5 +323,5 @@
     "wikidata:Q208562": "obo:Orphanet_558",
     "openalex:A5111465891": "wikidata:Q18618629"
   },
-  "generated": "2026-12-07T04:26:14.569Z"
+  "generated": "2026-12-14T04:39:35.993Z"
 }
